@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI YouTube Thumbnail Generator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">AI YouTube Studio</p>
+          <h1>AI YouTube Thumbnail Generator</h1>
+          <p class="subtitle">
+            Craft attention-grabbing thumbnails in minutes with smart presets, bold typography, and
+            creative layouts.
+          </p>
+          <div class="hero-actions">
+            <button class="primary" id="generateBtn">Generate thumbnail</button>
+            <button class="ghost" id="shuffleBtn">Surprise me</button>
+          </div>
+          <ul class="hero-metrics">
+            <li>
+              <strong>1,280×720</strong>
+              <span>Optimized size</span>
+            </li>
+            <li>
+              <strong>3</strong>
+              <span>Style modes</span>
+            </li>
+            <li>
+              <strong>Instant</strong>
+              <span>Preview</span>
+            </li>
+          </ul>
+        </div>
+        <div class="preview-card">
+          <div class="preview-header">
+            <span>Live preview</span>
+            <span class="badge" id="styleBadge">Vibrant</span>
+          </div>
+          <div class="preview-canvas" id="previewCanvas">
+            <div class="preview-text" id="previewText">
+              <p class="preview-kicker" id="previewKicker">AI Hacks</p>
+              <h2 id="previewTitle">Create Thumbnails That Pop</h2>
+              <p class="preview-subtitle" id="previewSubtitle">Boost clicks with smart layouts</p>
+            </div>
+          </div>
+          <div class="preview-footer">
+            <span>Background</span>
+            <div class="swatches" id="swatches"></div>
+          </div>
+        </div>
+      </header>
+
+      <main class="content">
+        <section class="form-card">
+          <h2>Describe your video</h2>
+          <p>Tell the AI what your video is about, choose a style, and customize the layout.</p>
+          <form id="thumbnailForm">
+            <label>
+              Video title
+              <input type="text" id="videoTitle" value="Create Thumbnails That Pop" />
+            </label>
+            <label>
+              Hook / short phrase
+              <input type="text" id="videoHook" value="AI Hacks" />
+            </label>
+            <label>
+              Supporting line
+              <input type="text" id="videoSubtitle" value="Boost clicks with smart layouts" />
+            </label>
+            <label>
+              Style preset
+              <div class="chip-group" id="styleChips"></div>
+            </label>
+            <label>
+              Color palette
+              <div class="palette" id="paletteOptions"></div>
+            </label>
+            <label>
+              Text alignment
+              <div class="chip-group" id="alignChips"></div>
+            </label>
+            <label>
+              Mood
+              <select id="moodSelect">
+                <option>Bold</option>
+                <option>Playful</option>
+                <option>Minimal</option>
+                <option>Futuristic</option>
+              </select>
+            </label>
+            <div class="form-actions">
+              <button type="submit" class="primary">Generate thumbnail</button>
+              <button type="button" class="ghost" id="resetBtn">Reset</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="tips">
+          <h2>AI creative tips</h2>
+          <div class="tip-grid">
+            <article>
+              <h3>Faces & focus</h3>
+              <p>Add a bold subject area for a face or product cut-out.</p>
+            </article>
+            <article>
+              <h3>Contrast</h3>
+              <p>Pick a background palette with strong contrast to make text pop.</p>
+            </article>
+            <article>
+              <h3>Short hooks</h3>
+              <p>Keep the hook under 3 words to create curiosity.</p>
+            </article>
+            <article>
+              <h3>Story cues</h3>
+              <p>Use arrows or rings around important focus points.</p>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
